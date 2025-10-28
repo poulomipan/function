@@ -1,0 +1,76 @@
+import java.util.Scanner;
+class fruitjuice
+{int product_code;
+        int pack_size;
+        int product_price;
+        String flavour;
+        String pack_type;
+        int price;
+
+    
+     fruitjuice()
+    {
+        product_code=0;
+         pack_size=0;
+         product_price=1;
+         flavour="";
+         pack_type="";
+        
+    }
+ void input ()
+    {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter product code");
+         product_code=sc.nextInt();
+        System.out.println("enter flavour");
+         flavour=sc.next();
+        System.out.println("enter pack type");
+         pack_type=sc.next();
+        System.out.println("enter product size");
+         pack_size=sc.nextInt();
+        System.out.println("enter product price");
+         product_price=sc.nextInt();
+        
+        
+        
+        
+    }
+    void discount()
+    {
+         product_price=product_price-10;
+        
+    }
+    void display()
+    {
+        System.out.println("product code"+"\t"+"flavour"+"\t"+"pack type"+"\t"+"product prize");
+        System.out.println(product_code+"\t"+flavour+"\t"+pack_type+"\t"+product_price);
+    }
+    public static void main(String args[])
+    {
+        fruitjuice obj=new fruitjuice();
+        obj.fruitjuice();
+        obj.input();
+        obj.discount();
+        obj.display();
+        
+        
+        
+    }
+}
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
